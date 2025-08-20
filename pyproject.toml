@@ -1,0 +1,15 @@
+[project]
+name = "scientific-news-agent"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Hugues Sibille", email = "hugo.sibille0508@gmail.com"},
+]
+dependencies = ["PyMuPDF>=1.26.3", "langchain-community>=0.3.27", "langchain>=0.3.27", "langchain-openai>=0.3.30", "langgraph>=0.2.40", "fastapi>=0.116.1", "uvicorn>=0.35.0", "python-dotenv>=1.0.0", "graphiti-core>=0.18.9", "davia>=0.1.14"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
